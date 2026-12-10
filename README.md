@@ -1,5 +1,5 @@
 <div align="center">
-  <h2>¡Hola!&nbsp;Soy&nbsp;Jaime&nbsp;<sub><img src="./mano.webp" width="24" height="24" alt="Mano saludando"></sub></h2>
+  <h2>¡Hola!&nbsp;Soy&nbsp;Jaime&nbsp;<sub><img src="./mano.webp" width="22" height="22" alt="Mano saludando"></sub></h2>
 </div>
 
 Estudiante del Grado Superior de Desarrollo de Aplicaciones Web, terminaré la formación en junio del 2027.
