@@ -1,6 +1,4 @@
-<h1 align="center">
-  ¡Hola! Soy Jaime 😁
-</h1>
+<h1 align="center">¡Hola, soy Jaime! 😁 </h1>
 
 ## 👨🏻‍💻 Sobre mí
 Estudiante del <strong>Grado Superior de Desarrollo de Aplicaciones Web</strong>, finalización en junio del 2027.
