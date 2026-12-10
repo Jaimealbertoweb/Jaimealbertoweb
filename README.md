@@ -1,5 +1,5 @@
 <h2 align="center">
-  ¡Hola! Soy Jaime
+  ¡Hola! Soy Jaime 👋🏻
   <img src="./mano.webp" width="24" align="top" alt="Mano saludando">
 </h2>
 
