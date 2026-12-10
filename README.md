@@ -1,7 +1,8 @@
-<h2 align="center">
-  ¡Hola! Soy Jaime
-  <img src="./mano.webp" width="24" align="top" alt="Mano saludando">
-</h2>
+<p align="center">
+  <img src="./mano.webp" width="48" height="48" alt="Mano saludando">
+</p>
+
+<h1 align="center">¡Hola! Soy Jaime</h1>
 
 Estudiante del Grado Superior de Desarrollo de Aplicaciones Web, terminaré la formación en junio del 2027.
 
