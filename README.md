@@ -4,7 +4,7 @@
 
 Estudiante del Grado Superior de Desarrollo de Aplicaciones Web, terminaré la formación en junio del 2027.
 
-👨🏻‍💻 Además, complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en el que sigo profundizando en desarrollo frontend y backend. De forma paralela, amplío mis conocimientos sobre inteligencia artificial y su aplicación al desarrollo de software.
+👨🏻‍💻 Complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en el que sigo profundizando en desarrollo frontend y backend. De forma paralela, amplío mis conocimientos sobre inteligencia artificial y su aplicación al desarrollo de software.
 
 ### Contacto
 
