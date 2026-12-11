@@ -11,10 +11,10 @@ Complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en
 
 <p align="center">
   <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
-    <img src="./logoBitucs.jpeg" width="45%" alt="BITUCS · Ver repositorio">
+    <img src="https://raw.githubusercontent.com/Jaimealbertoweb/bitucs-tienda-portallaves/main/logoBitucs.jpeg" width="45%" alt="BITUCS · Ver repositorio">
   </a>
   &nbsp;
   <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
-    <img src="./imagen.accesibilidad.png" width="45%" alt="Proyecto intermodular · Ver repositorio">
+    <img src="https://raw.githubusercontent.com/Jaimealbertoweb/proyecto-intermodular-DAW/main/imagen.accesibilidad.png" width="45%" alt="Proyecto intermodular · Ver repositorio">
   </a>
 </p>
