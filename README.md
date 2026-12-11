@@ -9,12 +9,37 @@ Complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en
 
 <h2>📌 Proyectos en desarrollo</h2>
 
-<p align="center">
-  <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
-    <img src="https://raw.githubusercontent.com/Jaimealbertoweb/bitucs-tienda-portallaves/main/logoBitucs.jpeg" width="45%" alt="BITUCS · Ver repositorio">
-  </a>
-  &nbsp;
-  <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
-    <img src="https://raw.githubusercontent.com/Jaimealbertoweb/proyecto-intermodular-DAW/main/imagen.accesibilidad.png" width="45%" alt="Proyecto intermodular · Ver repositorio">
-  </a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
+        <img src="./assets/proyectos/bitucs.png" width="100%" alt="BITUCS, tienda de portallaves artesanales">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
+        <img src="./assets/proyectos/intermodular.png" width="100%" alt="Proyecto intermodular de Desarrollo de Aplicaciones Web">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>BITUCS</strong></td>
+    <td align="center"><strong>Proyecto<br>intermodular de DAW</strong></td>
+  </tr>
+  <tr>
+    <td valign="top">Tienda online de portallaves artesanales con un personalizador para elegir marcos, telas y fotos, y previsualizar el resultado.</td>
+    <td valign="top">Proyecto final del ciclo en el que aplico lo aprendido y documento el proceso de desarrollo y las decisiones tomadas.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
+        <img src="./assets/proyectos/ver-repositorio.svg" width="110" alt="Ver repositorio de BITUCS">
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
+        <img src="./assets/proyectos/ver-repositorio.svg" width="110" alt="Ver repositorio del proyecto intermodular de DAW">
+      </a>
+    </td>
+  </tr>
+</table>
