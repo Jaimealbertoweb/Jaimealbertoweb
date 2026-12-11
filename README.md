@@ -11,7 +11,7 @@ Complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en
 
 <p align="center">
   <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
-    <img src="./bitucs.png" width="45%" alt="BITUCS · Ver repositorio">
+    <img src="./logoBitucs.jpeg" width="45%" alt="BITUCS · Ver repositorio">
   </a>
   &nbsp;
   <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
