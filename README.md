@@ -9,29 +9,27 @@ Complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en
 
 <h2>📌 Proyectos en desarrollo</h2>
 
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" align="center"><strong>BITUCS</strong></td>
-    <td width="50%" align="center"><strong>Proyecto intermodular de DAW</strong></td>
-  </tr>
-  <tr>
-    <td valign="top">Tienda online de portallaves artesanales con personalización de marcos, telas y fotos.</td>
-    <td valign="top">Proyecto final de DAW donde aplico lo aprendido y documento el proceso de desarrollo.</td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
-        <img src="./assets/proyectos/bitucs.png" width="60%" alt="BITUCS, tienda de portallaves artesanales">
-      </a>
+    <td width="50%" valign="top">
+      <h3 align="center">BITUCS</h3>
+      <p>Tienda online de portallaves hechos a mano con personalización de marcos, telas y fotos.</p>
+      <p align="center">
+        <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
+          <img src="./assets/proyectos/bitucs.png" width="60%" alt=""><br>
+          Repositorio de BITUCS en GitHub
+        </a>
+      </p>
     </td>
-    <td align="center">
-      <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
-        <img src="./assets/proyectos/intermodular.png" width="60%" alt="Proyecto intermodular de Desarrollo de Aplicaciones Web">
-      </a>
+    <td width="50%" valign="top">
+      <h3 align="center">Proyecto intermodular de DAW</h3>
+      <p>¿Puedo usar esta web? Guía previa de accesibilidad web para personas ciegas y con baja visión.</p>
+      <p align="center">
+        <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
+          <img src="./assets/proyectos/intermodular.png" width="60%" alt=""><br>
+          Repositorio del proyecto intermodular en GitHub
+        </a>
+      </p>
     </td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">Ver repositorio →</a></td>
-    <td align="center"><a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">Ver repositorio →</a></td>
   </tr>
 </table>
