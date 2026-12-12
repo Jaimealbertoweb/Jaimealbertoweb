@@ -17,7 +17,7 @@ Complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en
       <p align="center">
         <a href="https://github.com/Jaimealbertoweb/bitucs-tienda-portallaves">
           <img src="./assets/proyectos/bitucs.png" width="60%" alt=""><br>
-          Repositorio de BITUCS en GitHub
+          Repositorio de BITUCS
         </a>
       </p>
     </td>
@@ -27,7 +27,7 @@ Complemento mi formación con JSCamp, un itinerario Full Stack con JavaScript en
       <p align="center">
         <a href="https://github.com/Jaimealbertoweb/proyecto-intermodular-DAW">
           <img src="./assets/proyectos/intermodular.png" width="60%" alt=""><br>
-          Repositorio del proyecto intermodular en GitHub
+          Repositorio del proyecto intermodular
         </a>
       </p>
     </td>
